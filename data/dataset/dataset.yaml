@@ -1,0 +1,13 @@
+# YOLOv8n-seg dataset config
+# train: datasets/{coal,gangue,hybrid}+blur+fog+extracted_frames (1/2)
+# val: datasets/{coal,gangue,hybrid}+blur+fog+extracted_frames (3)
+# test: extracted_frames_augmented (all)
+
+path: D:\desktop\yjs\frequency enhancement\LFMA-YOLO\data\dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: coal
+  1: gangue

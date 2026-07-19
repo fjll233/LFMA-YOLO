@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs
+runs/
+runs_yolo_dataset/
+runs_lfem_compare/
+
+# Model weights - keep all
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and cache
+*.log
+*.cache
+*.csv
+*.json
+!fogblur_stats.txt
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Large datasets (keep only test subset)
+yolo_dataset/
+hybrid_testset_converted-1/

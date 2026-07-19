@@ -1,0 +1,30 @@
+# LFMA-YOLO Dependencies
+# Base: ultralytics (install separately)
+# pip install ultralytics>=8.0.0
+
+# Core
+torch>=1.10.0
+torchvision>=0.11.0
+numpy>=1.21.0
+opencv-python>=4.5.0
+Pillow>=8.0.0
+matplotlib>=3.3.0
+pyyaml>=5.4.0
+tqdm>=4.60.0
+scipy>=1.7.0
+
+# Logging & Monitoring
+tensorboard>=2.8.0
+
+# Data Processing
+pandas>=1.3.0
+seaborn>=0.11.0
+
+# COCO Evaluation
+pycocotools>=2.0
+
+# Image Augmentation
+albumentations>=1.0.0
+
+# Optional
+thop>=0.0.31  # FLOPs computation
